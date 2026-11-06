@@ -1,0 +1,30 @@
+{
+  "title": "Trading Program",
+  "subheading": "Turn your unproductive pre-finished inventory into cash with minimal cost.",
+  "intro": [
+    "Many flooring companies hold \"dead weight\" stock—products with undesirable or outdated finishes. As design trends evolve more rapidly than ever, we understand the challenge and offer a highly cost-effective solution to revitalize your assets.",
+    "Our Miami-based factory is not limited to finishing brand-new wood. We can take your existing pre-finished flooring and convert it to any color, texture, or finish you desire. Refinishing your inventory locally in our facility is guaranteed to be significantly more cost-effective than shipping products back to overseas manufacturers."
+  ],
+  "groups": [
+    {
+      "title": "Our Capabilities",
+      "text": "Working with the world's best brands for finishes, our specialties include UV oils, reactive stains, and water-based stains.",
+      "items": [
+        "State-of-the-art color conversion and wire-brushing",
+        "High-capacity production: Up to 3,600 sq. ft. per hour (two coats of clear UV oil)",
+        "Returned to you meticulously packaged as brand-new products"
+      ]
+    },
+    {
+      "title": "Terms & Privacy",
+      "text": "We guarantee that partnering with us will be an enormous success for you and your clients. To protect your business, this program operates strictly B2B.",
+      "items": [
+        "Exclusive \"Trade Only\" program access",
+        "Full Non-Disclosure and Confidentiality Agreements (NDA) provided for all trade accounts",
+        "*Note: Subject to minimum order quantities, board sizes, and top layer thickness limitations."
+      ]
+    }
+  ],
+  "closingText": "Please do not hesitate to contact us to discuss your inventory. You will be amazed by the transformative options available.",
+  "buttonLabel": "Inquire About Trade Services"
+}

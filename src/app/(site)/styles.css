@@ -1,0 +1,21 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Oswald:wght@200..700&display=swap');
+@import "tailwindcss";
+
+@theme {
+    --font-oswald: "Oswald", sans-serif;
+    --font-open-sans: "Open Sans", sans-serif;
+
+    --color-dark: var(--color-neutral-950);
+    --color-header: var(--color-slate-200);
+    --color-background: var(--color-white);
+
+    --text-main-heading: var(--text-6xl);
+    --text-main-heading--line-height: var(--text-5xl--line-height);
+    --text-main-heading--font-weight: 300;
+    
+    --text-section-heading: var(--text-4xl);
+    --text-section-heading--line-height: var(--text-4xl--line-height);
+
+    --text-paragraph: var(--text-xl);
+    --text-paragraph--line-height: var(--text-xl--line-height);
+}

@@ -1,0 +1,53 @@
+{
+  "title": "About",
+  "story": [
+    "European Wood Floors is operated by Pianeta Legno. As a family-owned company, we bring over 70 years of hardwood flooring experience to the community, introducing new, innovative styles—such as our famous extra-wide plank collection. The European Wood Floors brand is renowned for its strict engineering standards and unparalleled unique products.",
+    "Sourcing primarily from Europe, we specialize in multi-ply Baltic birch core engineered flooring planks. We currently maintain an extensive inventory in the US, with widths ranging from 5 to 20 inches and lengths up to 15 feet. Products are available finished or unfinished, with your choice of smooth or brushed textures.",
+    "Our dedicated focus has been to find, source, and produce the widest, longest, and most difficult-to-obtain European flooring in the world. This mission has taken us on expeditions to the far-reaching corners of the globe in search of premium oak lumber and exotic wood materials.",
+    "We exclusively sell our own brands and are a national leader in European-made pre-finished, unfinished, and exotic flooring. Shipping nationwide and worldwide directly from our logistics centers, we do more than just sell engineered hardwood. We supply state-of-the-art, European-made underlayment products, and we are proud to be the first—and currently the only—supplier in the United States of the highest standard European-made hypoallergenic and pet-friendly adhesives. There is nothing in the US that compares to our collections."
+  ],
+  "tipsHeading": "Maintenance Tips",
+  "tipsDescription": "Follow these guidelines to enjoy the beauty of your floor longer.",
+  "tips": [
+    {
+      "title": "Cleaning & Usage",
+      "items": [
+        "Sweep or vacuum regularly so abrasive dirt won't scratch the finish.",
+        "Wipe up any spilled liquid quickly from your floor.",
+        "Watch out for high heels—they are a hardwood floor's worst enemy after sand and water. Be mindful of sports footwear, particularly if worn or damaged."
+      ]
+    },
+    {
+      "title": "Mats & Carpets",
+      "items": [
+        "Always place mats outside and inside entrances to prevent the build-up of sand and dirt.",
+        "Put mats in front of the kitchen sink, dishwasher, and all workstations to protect your floor from dropped utensils, detergent, and food spills."
+      ]
+    },
+    {
+      "title": "Furniture Protection",
+      "items": [
+        "Attach felt pads to the feet of all furniture to make moving easier and prevent scratches. Keep pads clean and replace them if damaged.",
+        "Replace hard plastic casters with wide rubber or soft polyurethane/silicone casters.",
+        "Protect the floor when moving heavy furniture: use a mat turned upside down with a slightly smaller piece of plywood on top of it, place the furniture on the plywood, and slide it safely."
+      ]
+    },
+    {
+      "title": "Moisture & Light",
+      "items": [
+        "Maintain humidity levels between 40% and 60% year-round for your health and the protection of your wood.",
+        "Use a hygrometer to ensure relative humidity remains in the recommended range.",
+        "Avoid exposing the floor to intense sunlight or artificial light, which naturally causes wood to change color (especially lighter woods).",
+        "Move carpets occasionally and use a minimum number of light sources to keep color changes uniform."
+      ]
+    },
+    {
+      "title": "Things to Avoid",
+      "items": [
+        "Do not pour cleaners, acetone, or mineral spirits directly onto the floor.",
+        "Do not use a wet mop that leaves excess water behind.",
+        "Even with permitted systems, do not raise or lower the temperature of radiant/underfloor heating by more than 2.8°C (5°F) per day when turning the system on or off."
+      ]
+    }
+  ]
+}
