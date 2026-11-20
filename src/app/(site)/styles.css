@@ -2,20 +2,34 @@
 @import "tailwindcss";
 
 @theme {
-    --font-oswald: "Oswald", sans-serif;
-    --font-open-sans: "Open Sans", sans-serif;
+  --font-oswald: "Oswald", sans-serif;
+  --font-open-sans: "Open Sans", sans-serif;
 
-    --color-dark: var(--color-neutral-950);
-    --color-header: var(--color-slate-200);
-    --color-background: var(--color-white);
+  --color-dark: var(--color-neutral-950);
+  --color-header: var(--color-slate-200);
+  --color-background: var(--color-white);
+}
 
-    --text-main-heading: var(--text-6xl);
-    --text-main-heading--line-height: var(--text-5xl--line-height);
-    --text-main-heading--font-weight: 300;
-    
-    --text-section-heading: var(--text-4xl);
-    --text-section-heading--line-height: var(--text-4xl--line-height);
+@utility text-paragraph {
+  @apply font-open-sans text-xl leading-9;
+}
 
-    --text-paragraph: var(--text-xl);
-    --text-paragraph--line-height: var(--text-xl--line-height);
+@utility text-main-heading {
+  @apply font-oswald text-6xl font-thin uppercase;
+}
+
+@utility text-section-heading {
+  @apply font-oswald text-4xl font-light leading-none tracking-[0.02em] uppercase;
+}
+
+@utility text-list-heading {
+  @apply font-oswald leading-none tracking-[0.02em] uppercase;
+}
+
+@utility text-sub-heading {
+  @apply font-oswald text-xl font-normal uppercase leading-none tracking-[0.02em];
+}
+
+@utility article {
+  @apply text-dark mx-auto max-w-[900px] py-20;
 }

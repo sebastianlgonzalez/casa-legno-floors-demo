@@ -1,8 +1,7 @@
 export default async function Contacts() {
   return (
-    <main>
-      <div className="mx-auto max-w-[900px] py-14 md:py-20">
-        <h1 className="font-oswald text-5xl font-light uppercase leading-none tracking-[0.02em] md:text-6xl">
+    <main className="article">
+        <h1 className="text-main-heading">
           Contacts
         </h1>
 
@@ -81,7 +80,6 @@ export default async function Contacts() {
             </div>
           </div>
         </div>
-      </div >
     </main >
   );
 }
