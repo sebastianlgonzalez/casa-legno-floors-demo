@@ -1,6 +1,7 @@
 import {reader} from "@/src/app/reader";
 import {cache} from "react";
 import List from "@/src/components/List"
+import Table from "@/src/components/Table";
 
 const getAboutData = cache(async () => {
 	return await reader.singletons.about.read();
@@ -24,6 +25,8 @@ export default async function AboutPage() {
           </p>
         ))}
       </div>
+
+      <Table></Table>
 
       <h2 className="text-main-heading mt-10">
         {about.tipsHeading}
