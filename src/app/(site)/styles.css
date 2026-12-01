@@ -8,10 +8,12 @@
   --color-dark: var(--color-neutral-950);
   --color-header: var(--color-slate-200);
   --color-background: var(--color-white);
+
+	--breakpoint-nav: 896px;
 }
 
 @utility text-paragraph {
-  @apply font-open-sans text-xl leading-9;
+  @apply font-open-sans text-base leading-9;
 }
 
 @utility text-main-heading {

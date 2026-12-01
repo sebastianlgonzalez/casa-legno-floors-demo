@@ -1,17 +1,19 @@
+import {cn} from "@/src/utils/cn";
 import Image from 'next/image';
 import Link from 'next/link';
+import MobileNav from "./MobileMenu";
 
 const navItems = [
-  { id: '01', label: 'Home', href: '/', active: true },
-  { id: '02', label: 'About', href: '/about' },
-  { id: '03', label: 'Products', href: '/products' },
-  { id: '04', label: 'Trading Program', href: '/trading-program' },
-  { id: '05', label: 'Contacts', href: '/contacts' },
+  { label: "Home", href: "/", active: true },
+  { label: "About", href: "/about" },
+  { label: "Products", href: "/products" },
+  { label: "Trading Program", href: "/trading-program" },
+  { label: "Contacts", href: "/contacts" },
 ];
 
 export default function Header() {
   return (
-    <header className="sticky top-0 z-50 flex h-[64px] items-center justify-between bg-slate-200 px-8 shadow-md">
+    <header className="sticky top-0 z-50 flex h-[64px] items-center bg-white border-b border-black/7 justify-between px-8 leshadow-md">
       <div
         aria-hidden="true"
         className="absolute inset-0 -z-10 bg-[url('/AdobeStock_231617178.jpeg')] bg-size-[1500px_auto] bg-repeat opacity-10"
@@ -26,13 +28,17 @@ export default function Header() {
           className="h-[64px] w-auto"
         />
       </Link>
-      <nav className="flex flex-wrap items-center justify-end gap-x-8 gap-y-1 font-[340]">
-        {navItems.map(({ id, label, href }) => (
-          <Link key={id} href={href} className="font-oswald text-lg tracking-[0.07em]">
-            {label}
+      <nav className={cn(
+        "flex flex-wrap items-center justify-end gap-x-8 gap-y-1 font-[340]"
+
+      )}>
+        {navItems.map((navItem) => (
+          <Link key={navItem.label} href={navItem.href} className="font-oswald text-lg tracking-[0.07em]">
+            {navItem.label}
           </Link>
         ))}
       </nav>
+      <MobileNav links={navItems} />
     </header>
   );
 }

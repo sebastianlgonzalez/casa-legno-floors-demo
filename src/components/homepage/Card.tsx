@@ -18,13 +18,20 @@ export default function Card({
   imageAlt = "",
 }: CardProps) {
   return (
-    <Link href={url} className="bg-white flex flex-col w-[450px] h-[200px] shadow-md rounded-md p-6">
-      <div className="flex justify-between mb-2 h-fit">
-        <h2 className="font-oswald text-4xl font-light uppercase tracking-[0.02em] leading-none">{title}</h2>
+    <Link
+      href={url}
+      className="relative isolate overflow-hidden flex flex-col w-[450px] h-[200px] shadow-md p-6 ring-1 ring-black/7"
+    >
+      <div
+        aria-hidden="true"
+        className="absolute inset-0 -z-10 bg-[url('/AdobeStock_231617178.jpeg')] bg-size-[1500px_auto] bg-repeat opacity-10"
+      />
+      <div className="flex justify-between mb-4 h-fit">
+        <h2 className="text-sub-heading">{title}</h2>
         <ArrowRight aria-hidden="true" className="size-6" />
       </div>
-      <div className="flex flex-1 gap-8">
-        <p className="font-open-sans flex-1 text-xl leading-9">{description}</p>
+      <div className="flex flex-1 gap-4">
+        <p className="text-paragraph">{description}</p>
         {image && (
           <div className="relative aspect-square">
             <img src={image} alt={imageAlt} className="absolute size-full rounded-sm object-cover" />

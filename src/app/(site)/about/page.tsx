@@ -17,23 +17,23 @@ export default async function AboutPage() {
         {about.title}
       </h1>
 
-      <div className="mt-10 space-y-6">
+      <div className="mt-6 space-y-2">
         {about.story.map((p, i) => (
-          <p className="text-paragraph" key={i}>
+          <p key={i} className="text-paragraph indent-4">
             {p}
           </p>
         ))}
       </div>
 
-      <h2 className="text-main-heading mt-16">
+      <h2 className="text-main-heading mt-10">
         {about.tipsHeading}
       </h2>
 
-      <p className="text-sub-heading mt-6">
+      <p className="text-sub-heading mt-4">
         {about.tipsDescription}
       </p>
 
-      <div className="text-paragraph grid gap-x-16 gap-y-12 grid-cols-2 mt-10">
+      <div className="text-paragraph grid gap-x-16 gap-y-4 grid-cols-2 mt-10">
         {about.tips.map((section) => (
           <List key={section.title} title={section.title} items={section.items} ></List>
         ))}

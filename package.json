@@ -8,11 +8,14 @@
     "@opennextjs/cloudflare": "^1.19.11",
     "@tailwindcss/postcss": "^4.3.4",
     "clsx": "^2.1.1",
+    "i": "^0.3.7",
     "lucide-react": "^1.49.0",
     "next": "^15.5.15",
+    "npm": "^12.2.3",
     "postcss": "^8.5.28",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
+    "tailwind-merge": "^3.7.1",
     "tailwindcss": "^4.3.4"
   },
   "devDependencies": {
@@ -28,5 +31,9 @@
     "deploy": "opennextjs-cloudflare build --dangerouslyUseUnsupportedNextVersion && opennextjs-cloudflare deploy",
     "upload": "opennextjs-cloudflare build --dangerouslyUseUnsupportedNextVersion && opennextjs-cloudflare upload",
     "cf-typegen": "wrangler types --env-interface CloudflareEnv cloudflare-env.d.ts"
+  },
+  "allowScripts": {
+    "esbuild@0.28.2": true,
+    "workerd@1.20261103.1": true
   }
 }
